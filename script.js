@@ -85,7 +85,7 @@ function startListening() {
   };
 
   recognition.onresult = function (event) {
-    var transcript = event.results.transcript;
+    var transcript = event.results[0][0].transcript;
     handleUserResponse(transcript);
   };
 
