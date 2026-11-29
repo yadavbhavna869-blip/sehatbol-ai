@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SehatBol AI - Voice Health Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-container">
+  <header>
+    <h1>🩺 SehatBol AI</h1>
+    <p>Aapki Apni Bhasha Mein Health Guide</p>
+  </header>
+
+  <!-- Step 1: Language Selection -->
+  <div id="lang-screen" class="screen">
+    <h2>Apni Bhasha Chunein / Choose Language</h2>
+    <button class="lang-btn btn-hi" onclick="startApp('hi')">🇮🇳 हिंदी में बात करें</button>
+    <button class="lang-btn btn-en" onclick="startApp('en')">🇬🇧 Speak in English</button>
+  </div>
+
+  <!-- Step 2: Main Voice Interface -->
+  <div id="chat-screen" class="hidden">
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="controls">
+      <button id="mic-btn" class="mic-btn" onclick="startListening()">🎤 Bolkar Batayein</button>
+      <div class="text-fallback">
+        <input type="text" id="text-input" placeholder="Ya yahan likhein..." onkeypress="if(event.key==='Enter') sendText()" />
+        <button onclick="sendText()">Bhejein</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
