@@ -174,7 +174,7 @@ function showSummary() {
     }
 
     precautions = '• Khoob paani aur ORS piyein.<br>• Poora aaram karein.<br>• Bina doctor ki salah ke tez dawai na lein.';
-    spokenSummary = 'Aapki summary: Takleef hai ' + symptom + ', umar ' + age + ', aur samay ' + duration + '. Agla kadam: ' + nextStep;
+    spokenSummary = 'Aapki summary: Takleef hai ' + symptom + ', umar ' + age + ', aur samay ' + duration + '. Agla kadam: ' + nextStep + '.  Khoob paani aur ORS piyein. Poora aaram karein. Bina doctor ki salah ke tez dawai na lein.';
 
     cardHTML = '<div class="summary-card">' +
       '<h3>📋 SehatBol Summary</h3>' +
@@ -194,7 +194,7 @@ function showSummary() {
     }
 
     precautions = '• Drink plenty of water and fluids.<br>• Take proper rest.<br>• Avoid taking medicines without a doctor advice.';
-    spokenSummary = 'Your summary: Symptoms ' + symptom + ', age ' + age + ', for ' + duration + '. Next step: ' + nextStep;
+    spokenSummary = 'Your summary: Symptoms ' + symptom + ', age ' + age + ', for ' + duration + '. Next step: ' + nextStep + 'Drink plenty of water and fluids. Take proper rest. Avoid taking medicines without a doctor advice.';
 
     cardHTML = '<div class="summary-card">' +
       '<h3>📋 SehatBol Summary</h3>' +
