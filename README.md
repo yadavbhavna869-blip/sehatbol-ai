@@ -8,7 +8,7 @@
 - **Guided 3-Step Triage Flow:** Asks simple follow-up questions one by one about **age**, **duration of symptoms**, and **critical warning signs** (trouble breathing, severe chest pain).
 - **Audio Summary & Next Steps:** Displays captured symptoms, recommended next care steps, basic home precautions, and a **Listen Aloud** button.
 - **Typing Fallback & Safety Disclaimer:** Includes text input if mic permission is unavailable and clearly notes that this is general guidance, not a medical diagnosis.
-
+ 
 ## 🛠️ Tech Stack & Workflow
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript
 - **Voice APIs:** Browser-native Web Speech API (`SpeechRecognition` & `SpeechSynthesis`)
