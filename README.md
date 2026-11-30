@@ -15,7 +15,7 @@
 - **Workflow:** Built using **Wispr Flow** voice dictation for rapid problem framing and documentation.
 
 ## 🚀 Project Links
-- **Live Website:** https://github.io
+- **Live Website:** https://yadavbhavna869-blip.github.io/sehatbol-ai/
 - **GitHub Repository:** https://github.com
 
 ## 👥 Team
