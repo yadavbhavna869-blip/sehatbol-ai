@@ -1,38 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SehatBol AI - Voice Health Guide</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SehatBol AI</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="app-container">
-  <header>
-    <h1>🩺 SehatBol AI</h1>
-    <p>Aapki Apni Bhasha Mein Health Guide</p>
-  </header>
+<div class="app">
+<header>
+<h1>🩺 SehatBol AI</h1>
+<p>Aapki Apni Bhasha Mein Health Guide</p>
+</header>
 
-  <!-- Step 1: Language Selection -->
-  <div id="lang-screen" class="screen">
-    <h2>Apni Bhasha Chunein / Choose Language</h2>
-    <button class="lang-btn btn-hi" onclick="startApp('hi')">🇮🇳 हिंदी में बात करें</button>
-    <button class="lang-btn btn-en" onclick="startApp('en')">🇬🇧 Speak in English</button>
-  </div>
+<div id="lang-screen" class="screen">
+<h2>अपनी भाषा चुनें</h2>
+<button class="lang hi" onclick="startApp('hi')">🇮🇳 हिंदी में बात करें</button>
+<button class="lang en" onclick="startApp('en')">🇬🇧 Speak English</button>
+</div>
 
-  <!-- Step 2: Main Voice Interface -->
-  <div id="chat-screen" class="hidden">
-    <div id="chat-box" class="chat-box"></div>
+<div id="chat-screen" class="hidden">
+<div id="chat" class="chat"></div>
 
-    <div class="controls">
-      <button id="mic-btn" class="mic-btn" onclick="startListening()">🎤 Bolkar Batayein</button>
-      <div class="text-fallback">
-        <input type="text" id="text-input" placeholder="Ya yahan likhein..." onkeypress="if(event.key==='Enter') sendText()" />
-        <button onclick="sendText()">Bhejein</button>
-      </div>
-    </div>
-  </div>
+<div class="controls">
+<button id="mic" class="mic" onclick="listen()">🎤 बोलकर बताएं</button>
+<div class="inputrow">
+<input id="message" type="text" placeholder="अपनी परेशानी लिखें...">
+<button class="send" onclick="send()">भेजें</button>
+</div>
+<button class="restart" onclick="restart()">🔄 नई बातचीत</button>
+</div>
+
+<div class="note">यह सामान्य स्वास्थ्य जानकारी है, डॉक्टर की जांच का विकल्प नहीं।</div>
+</div>
 </div>
 
 <script src="script.js"></script>
