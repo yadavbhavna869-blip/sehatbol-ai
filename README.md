@@ -17,6 +17,8 @@
 ## 🚀 Project Links
 - **Live Website:** https://yadavbhavna869-blip.github.io/sehatbol-ai/
 - **GitHub Repository:** https://github.com/yadavbhavna869-blip/sehatbol-ai
+- **Demo Vedio:** https://youtu.be/LnUjyvAPVnQ?si=h_IziO2ef9AJY3aE
+- **PDF Link:** https://drive.google.com/file/d/1CpFJ9tXU_tULQIQ9ARUkcDiy451TCfMW/view?usp=drivesdk
 
 ## 👥 Team
 - **Bhavna Yadav** (Team Leader) – 3rd Semester CSE
