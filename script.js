@@ -3,7 +3,6 @@ let lang = 'hi';
 let recognition = null;
 let previousReply = '';
 let lastDisease = [];
-
 const diseases = [
 {
 keys:['बुखार','बुखार है','बदन गर्म','तेज बुखार','bukhar','bukhaar','fever'],
