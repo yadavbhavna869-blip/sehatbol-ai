@@ -21,6 +21,8 @@
 - **PDF Link:** https://drive.google.com/file/d/159pf75zSj-bgwlMu0158z3aiWZwoyxNc/view?usp=drivesdk
 
 ## 👥 Team
-- **Bhavna Yadav** (Team Leader) – 3rd Semester CSE
-- **Ashish Sahu** – 3rd Semester CSE
+- **Ashish Sahu** (Team Leader) – 3rd Semester CSE
+- **Bhavna Yadav** – 3rd Semester CSE
 - **Tanvi Vyas** – 3rd Semester CSE
+- **Anmol Yadav** – 3rd Semester CSE
+- **Chahak Malviya** – 3rd Semester CSE
