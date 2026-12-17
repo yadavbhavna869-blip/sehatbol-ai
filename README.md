@@ -16,8 +16,6 @@
 
 ## 🚀 Project Links
 - **Live Website:** https://yadavbhavna869-blip.github.io/sehatbol-ai/
-- **GitHub Repository:** https://github.com/yadavbhavna869-blip/sehatbol-ai
-- **PDF Link:** https://drive.google.com/file/d/159pf75zSj-bgwlMu0158z3aiWZwoyxNc/view?usp=drivesdk
 
 ## 👥 Team
 - **Ashish Sahu** (Team Leader) – 3rd Semester CSE
