@@ -18,6 +18,6 @@
 - **Live Website:** https://yadavbhavna869-blip.github.io/sehatbol-ai/
 
 ## 👥 Team
-- **Bhavna Yadav** (Team Leader) – 3rd Semester CSE
+- **Bhavna Yadav** – 3rd Semester CSE
 - **Ashish Sahu** – 3rd Semester CSE
 - **Tanvi Vyas** – 3rd Semester CSE
