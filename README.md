@@ -1,5 +1,7 @@
 # 🩺 SehatBol AI – Voice-First Multilingual Health Guide
 
+>> TEAM SyntaX3 Project:
+
 **SehatBol AI** is a voice-first health symptom guide and care-navigation web app designed for rural, semi-urban, and small-town Indian users—especially older adults and families—who feel more comfortable speaking in their own language rather than reading or typing complex medical terms.
 
 ## 🌟 Key Features
@@ -15,9 +17,10 @@
 - **Workflow:** Built using **Wispr Flow** voice dictation for rapid problem framing and documentation.
 
 ## 🚀 Project Links
-- **Live Website:** https://yadavbhavna869-blip.github.io/sehatbol-ai/
+- **Live Website: https://yadavbhavna869-blip.github.io/sehatbol-ai/
+- **PDF Link: https://drive.google.com/file/d/1mEHIKou0tw-SvdJ8B1cbbKg8hzD45exY/view?usp=drivesdk
 
-## 👥 Team
-- **Bhavna Yadav** – 3rd Semester CSE
-- **Ashish Sahu** – 3rd Semester CSE
-- **Tanvi Vyas** – 3rd Semester CSE
+## 👥 Team SyntaX3:
+- **Tanvi Vyas** (Team Leader) – 3rd Semester CSE
+- **Bhavna Yadav** (Team Member) – 3rd Semester CSE
+- **Ashish Sahu** (Team Member) – 3rd Semester CSE
